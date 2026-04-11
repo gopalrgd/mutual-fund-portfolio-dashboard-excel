@@ -1,7 +1,7 @@
 # mutual-fund-portfolio-dashboard-excel
 Automated Mutual Fund Portfolio Dashboard using Excel, Power Query and VBA
 # 📊 Mutual Fund Portfolio Dashboard (Excel)
-
+<img src ="https://github.com/gopalrgd/mutual-fund-portfolio-dashboard-excel/blob/4e89e3418a01bcf17c86c356b36b46136f69a6d9/MF_Portfolio_Dashboard_Automated.xlsm.PNG" alt= "image Description" width ="100%">
 ## 🚀 Overview
 
 This project is an automated Mutual Fund Portfolio Dashboard built using Excel, Power Query, and VBA.
